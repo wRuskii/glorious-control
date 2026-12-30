@@ -7,6 +7,9 @@ rate, debounce, buttons, lighting, profiles and low-battery notifications.
 - Started in the notification area, it uses about 2 MB of memory and no measurable CPU.
 - One executable of under 5 MB. Nothing to install.
 
+> **Programmed with AI.** The code, the tests and the documentation were written by Claude, an AI
+> model by Anthropic, from a person's specification. See [How it was made](#how-it-was-made).
+
 > **Status: 0.1.0, not yet confirmed on hardware for writing.** Reading the battery and the
 > firmware is tested on a real mouse, by cable and over the air. The settings are sent exactly
 > as [mxw](https://github.com/korkje/mxw) sends them and are tested against a simulated mouse,
@@ -75,6 +78,24 @@ cargo build --release --locked
 The result is `target\release\glorious-control.exe`. See
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for reproducible builds and measurements, and
 [CONTRIBUTING.md](CONTRIBUTING.md) to take part.
+
+## How it was made
+
+A person decided what the program had to do and set the rules on security, performance and
+hardware support. Claude (Opus 5.6, through [Claude Code](https://claude.com/claude-code)) did the
+research, the design, the code, the tests and these documents.
+
+What that means for you:
+
+- **The protocol was not made up by the AI.** Every command comes from
+  [mxw](https://github.com/korkje/mxw), or was seen on a real mouse.
+  [docs/HARDWARE.md](docs/HARDWARE.md) says which is which.
+- **It was checked by running it**: automated tests, the linter, dependency audits, and the
+  program itself with a simulated mouse. With a real mouse, only reading was checked.
+- **It has had no independent human review.** AI-written code can contain mistakes that look
+  right. Read it before trusting it with anything important, and please report what you find.
+
+Contributions made with AI are welcome under the same [rules](CONTRIBUTING.md) as any other.
 
 ## License
 
