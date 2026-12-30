@@ -1,0 +1,21 @@
+# Dependency policy, checked with `cargo deny check`.
+
+[graph]
+# What is not compiled for Windows is not part of the program.
+targets = ["x86_64-pc-windows-msvc"]
+
+[advisories]
+yanked = "deny"
+unmaintained = "workspace"
+
+[licenses]
+# All permissive. The last two are the licenses of the fonts built into egui.
+allow = ["MIT", "Apache-2.0", "ISC", "Zlib", "Unicode-3.0", "OFL-1.1", "Ubuntu-font-1.0"]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
