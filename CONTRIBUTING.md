@@ -2,7 +2,7 @@
 
 ## Most useful right now
 
-Reports from real mice. If you have a Model D Wireless:
+Reports from other units and firmware versions. If you have a Model D Wireless:
 
 - **Did applying each section work?** Include the message at the bottom of the window and the
   firmware shown in the dashboard.

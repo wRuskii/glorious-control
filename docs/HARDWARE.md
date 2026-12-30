@@ -44,7 +44,8 @@ and the payload starts at 7. In the reply, byte 1 is the status:
 - **Measured**: seen on a real Model D Wireless with this project's code.
 - **Reference**: implemented by [korkje/mxw](https://github.com/korkje/mxw), whose author
   captured the traffic of the official software. This project sends the same bytes, which the
-  tests check. **Not yet tried on a real mouse from here.**
+  tests check. The project's author has applied settings with this program to a real Model D
+  Wireless, and they work.
 - **Manufacturer**: stated in the
   [product guide](https://www.gloriousgaming.com/pages/guide-model-d-wireless).
 

@@ -1,7 +1,7 @@
 # Security
 
 This program is designed to be small enough to audit. That is not a promise that it has no
-vulnerabilities: it is young, and nobody outside the project has reviewed it.
+vulnerabilities: its author has reviewed it, but there has been no outside security audit.
 
 ## Reporting a vulnerability
 
